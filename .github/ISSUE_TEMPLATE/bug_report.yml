@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in the workflow broke or did the wrong thing.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste a Cremi token, a `~/.config/cremi/config.json`, or private media you do not want public.
+        A security problem goes to SECURITY.md, not here.
+  - type: input
+    id: version
+    attributes:
+      label: Workflow version
+      description: "`cat VERSION`, or `workflow` in the project's project.json, or `project.py source <file.mp4>`."
+      placeholder: 0.16.0 (commit abc1234)
+    validations:
+      required: true
+  - type: dropdown
+    id: step
+    attributes:
+      label: Skill or step
+      options:
+        - mv-setup (machine setup, doctor)
+        - mv-make (orchestration, project, cap)
+        - mv-song-analysis
+        - mv-concept
+        - mv-character-sheet / mv-design-sheets
+        - mv-storyboard
+        - mv-image-prompt / mv-video-prompt
+        - mv-render-cremi (submit, poll, money gate)
+        - mv-clip-qa
+        - mv-edit (cuts, grade, export)
+        - mv-short-studio
+        - a package (sketch-to-video, lyric-music-video, dance-to-video)
+        - other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: The exact message or traceback helps most.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: What you asked the agent, or the command that failed.
+  - type: input
+    id: credits
+    attributes:
+      label: Credits involved
+      description: Were credits charged for a result you did not get? How many?
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, agent (Claude Code / Codex + version), `cremi --version`, `python3 --version`.
+      placeholder: macOS 15, Claude Code 2.x, cremi 0.8.0, Python 3.12
+    validations:
+      required: true

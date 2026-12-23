@@ -1,0 +1,180 @@
+{
+  "_source": "The skill's prompt-writing profiles (dialect, character cap SP-13/SP-29/PD-39, image count, first/last frame) for the models the skill knows how to prompt. NO prices copied here: live prices and the model list are read at run time with `cremi models --type video` (CLI ≥0.8) or `cremi --json run list_video_models`, the real price with `--quote`. Check the profiles against Cremi: scripts/check-model-table.py at the repo root (0 credits).",
+  "seedance-2.0": {
+    "dialect": "seedance",
+    "guide": "seedance-2.0.md",
+    "cap_chars": 10810,
+    "cap_note": "no known hard cap; 10,810 characters ran fine (PD-39)",
+    "director_words": [
+      400,
+      800
+    ],
+    "durations": [
+      4,
+      15
+    ],
+    "max_images": 9,
+    "image_is": "first_frame",
+    "end_image": true,
+    "first_frame_excludes_refs": true,
+    "downbeats": false
+  },
+  "seedance-2.0-fast": {
+    "dialect": "seedance",
+    "guide": "seedance-2.0.md",
+    "cap_chars": 10810,
+    "director_words": [
+      400,
+      800
+    ],
+    "durations": [
+      4,
+      15
+    ],
+    "max_images": 9,
+    "image_is": "first_frame",
+    "end_image": false,
+    "first_frame_excludes_refs": true,
+    "downbeats": false
+  },
+  "seedance-2.0-mini": {
+    "dialect": "seedance",
+    "guide": "seedance-2.0.md",
+    "cap_chars": 10810,
+    "director_words": [
+      400,
+      800
+    ],
+    "durations": [
+      4,
+      15
+    ],
+    "max_images": 9,
+    "image_is": "first_frame",
+    "end_image": false,
+    "first_frame_excludes_refs": true,
+    "downbeats": false,
+    "note": "new in the table on 2026-11-25 (CLI 0.6.0); replaces the removed seedance-2.0-mini-avis; not A/B tested"
+  },
+  "seedance-2.5": {
+    "dialect": "seedance25",
+    "guide": "seedance-2.5.md",
+    "cap_chars": 10810,
+    "cap_note": "cap not measured",
+    "director_words": [
+      400,
+      800
+    ],
+    "durations": [
+      4,
+      15
+    ],
+    "max_images": 9,
+    "image_is": "reference",
+    "end_image": false,
+    "first_frame_excludes_refs": false,
+    "downbeats": false
+  },
+  "seedance-2.5-flash": {
+    "dialect": "seedance25",
+    "guide": "seedance-2.5.md",
+    "cap_chars": 10810,
+    "cap_note": "cap not measured",
+    "director_words": [
+      400,
+      800
+    ],
+    "durations": [
+      4,
+      15
+    ],
+    "max_images": 9,
+    "image_is": "reference",
+    "end_image": false,
+    "first_frame_excludes_refs": false,
+    "downbeats": false,
+    "note": "new in the table on 2026-11-25; accepts photos of real people; not A/B tested"
+  },
+  "minimax-h3": {
+    "dialect": "h3",
+    "guide": "minimax-h3.md",
+    "cap_chars": 7000,
+    "margin_chars": 150,
+    "director_words": [
+      250,
+      550
+    ],
+    "durations": [
+      4,
+      15
+    ],
+    "max_images": 5,
+    "image_is": "reference",
+    "image_required": true,
+    "end_image": false,
+    "first_frame_excludes_refs": false,
+    "downbeats": true
+  },
+  "minimax-h3-max": {
+    "dialect": "h3",
+    "guide": "minimax-h3.md",
+    "cap_chars": 7000,
+    "margin_chars": 150,
+    "director_words": [
+      250,
+      550
+    ],
+    "durations": [
+      5,
+      15
+    ],
+    "max_images": 2,
+    "image_is": "reference",
+    "image_required": false,
+    "end_image": false,
+    "first_frame_excludes_refs": false,
+    "downbeats": true
+  },
+  "minimax-h3-highspeed": {
+    "dialect": "h3",
+    "guide": "minimax-h3.md",
+    "cap_chars": 7000,
+    "margin_chars": 150,
+    "director_words": [
+      250,
+      550
+    ],
+    "durations": [
+      4,
+      15
+    ],
+    "max_images": 5,
+    "image_is": "reference",
+    "image_required": false,
+    "end_image": false,
+    "first_frame_excludes_refs": false,
+    "downbeats": true,
+    "note": "new in the table on 2026-11-25; goes through cremi; not A/B tested"
+  },
+  "minimax-h3-lite": {
+    "dialect": "h3",
+    "guide": "minimax-h3.md",
+    "cap_chars": 7000,
+    "margin_chars": 150,
+    "director_words": [
+      250,
+      550
+    ],
+    "durations": [
+      4,
+      15
+    ],
+    "max_images": 5,
+    "image_is": "reference",
+    "image_required": false,
+    "end_image": false,
+    "first_frame_excludes_refs": false,
+    "downbeats": true,
+    "note": "new in the table on 2026-11-25; goes through cremi; not A/B tested"
+  }
+}

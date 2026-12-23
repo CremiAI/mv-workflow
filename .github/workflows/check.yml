@@ -1,0 +1,54 @@
+# Machine check on macOS and Windows. No network calls to Cremi, 0 credits: `cremi` in the tests is a fake placed
+# first on PATH.
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main, published]
+  workflow_dispatch:
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash  # Windows: Git Bash — the shell Claude Code uses to run skill commands
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: ffmpeg
+        run: |
+          if [ "$RUNNER_OS" = "Windows" ]; then choco install -y --no-progress ffmpeg; else brew install ffmpeg; fi
+      - name: python3 command available (skills call `python3 -I …`)
+        run: python3 --version || { mkdir -p "$HOME/bin" && printf '#!/bin/sh\nexec python "$@"\n' > "$HOME/bin/python3" && chmod +x "$HOME/bin/python3" && echo "$HOME/bin" >> "$GITHUB_PATH"; }
+      - name: compile every Python script
+        run: python -I -m compileall -q .claude scripts tests packages
+      - name: sh -n shell scripts
+        if: runner.os != 'Windows'
+        run: for f in $(git ls-files '*.sh'); do sh -n "$f"; done
+      - name: lint skills (gate sentence, repo check, AGENTS.md)
+        run: python -I scripts/lint-skills.py
+      - name: recipe book is regenerated from its JSONL
+        run: python -X utf8 -I scripts/build-recipe-book.py --check
+      - name: full test suite (macOS)
+        if: runner.os != 'Windows'
+        run: python -X utf8 -m unittest discover -s tests -v
+      # Windows: the required mv-setup path + the studio shortcut path. The other skills (song analysis, concept,
+      # sheets, clip-qa, edit) do not yet open()/print UTF-8 everywhere — docs/known-issues.md #14.
+      # test_doctor_login / test_doctor_cremi_check: their fake cremi/curl/npm are sh scripts, Windows cannot run them — #15.
+      - name: setup + shortcut path tests (Windows)
+        if: runner.os == 'Windows'
+        run: >-
+          python -X utf8 -m unittest -v test_studio test_credit_cap test_doctor_minimal test_lint_skills
+          test_install_global_and_update test_workflow_source test_pkg_lyric_music_video test_pkg_lyric_music_video_v21
+          test_project_migration test_build_public_snapshot test_check_published
+        working-directory: tests

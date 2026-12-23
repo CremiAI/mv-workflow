@@ -1,0 +1,60 @@
+{
+ "_project": {
+  "bucket": "realistic",
+  "medium_line": "",
+  "style": {
+   "sheet": "Photorealistic character and design reference, natural skin texture, even neutral studio light",
+   "location": "Cinematic live-action film, a quiet small-town porch in late summer"
+  },
+  "model": "gpt-image-2",
+  "resolution": "2K",
+  "aspect_ratio": "16:9",
+  "concept": null
+ },
+ "Mara": {
+  "kind": "character",
+  "type": "person",
+  "who": "woman",
+  "members": 1,
+  "description": "A woman in her mid-sixties, small and wiry, standing very straight. A long face with high cheekbones, deep-set pale grey-blue eyes under thin arched grey brows, a slightly hooked nose and a wide mouth with thin lips. Deep laugh lines fan out from the corners of her eyes. Short grey hair, swept back from the forehead and tucked behind the ears.",
+  "age": "mid 60s",
+  "hair": "short grey hair, swept back from the forehead and tucked behind the ears",
+  "face_hidden": false,
+  "face_hidden_source": "",
+  "refs": [],
+  "status": "draft",
+  "url": "",
+  "file": "assets/characters/mara/sheet.png"
+ },
+ "Mara cardigan": {
+  "kind": "wardrobe",
+  "wears": [
+   "Mara"
+  ],
+  "short": "a long oatmeal cardigan over a faded blue house dress",
+  "description": "A long oatmeal wool cardigan in a loose knit, hip length, with two deep patch pockets, worn open over a faded blue cotton house dress that falls just below the knee; flat brown leather slippers.",
+  "refs": [],
+  "status": "draft",
+  "url": ""
+ },
+ "Porch": {
+  "kind": "location",
+  "place": "exterior",
+  "short": "the white-painted wooden porch of a small clapboard house",
+  "sheet_layout": "Location sheet of one place on one wide image. HERO, full width across the top 60 percent: eye level from the front steps, looking at the porch with the screen door in the centre of the back wall, the porch light above it, the rail running left and right, the dark yard in the foreground. BOTTOM LEFT: from the far left end of the porch looking along the rail toward the door, showing where the boards meet the house wall. BOTTOM MIDDLE: the reverse view from just inside the screen door looking out through the mesh, the rail and the road beyond it, the porch light now above the camera. BOTTOM RIGHT, BIRD'S-EYE: high above the yard looking down steeply at the porch roof edge, the steps and the path to the road; the roof stays intact. All four views show the same landmarks at the same size and in the same places, the place empty of people, and light colour, contrast and mood match across the views. Nothing is laid over the image: no insets, captions, numbers, labels, rulers or extra panels; the view names are directions, not words to draw.",
+  "description": "The front porch of a small one-storey clapboard house, ending at the three wooden steps down to the yard. A screen door in the centre of the back wall opens into a narrow hall; a waist-high rail runs along the front and both ends, with a gap at the steps. In the foreground the yard grass and a gravel path to the road, in the middle the porch boards and rail, at the far edge the screen door and the house wall. White paint flaking on the posts and rail, grey weathered floorboards, a dented aluminium screen door with a fine mesh. Dusk: a deep blue sky gives a cool fill, the single bulb above the door is the only warm light, and the corners of the porch fall into shadow. Late summer, still air, nobody is there.",
+  "crowd": "",
+  "refs": [],
+  "status": "draft",
+  "url": ""
+ },
+ "Porch light": {
+  "kind": "element",
+  "short": "a bare bulb in a small glass shade above the door",
+  "sheet_layout": "One object shown three ways side by side on a seamless neutral backdrop, like a page from a props inventory photograph; three panels across, each as tall as the image. Panel 01, left, PORCH LIGHT: the whole fixture at three-quarter view. Panel 02, centre, SIDE: the angle that shows how far the shade stands off its wall plate. Panel 03, right, CLOSE-UP: a big crop of the bulb inside the ribbed glass shade and the brass screw ring, large enough to read. Next to panel 01, its longest measurement in centimetres. Shape, proportions, material, colour, wear and markings are the same in all three panels, and no other object appears. Captions give only the panel number and name.",
+  "description": "A small wall-mounted porch light about 22 cm tall. A round brass wall plate, a short curved arm and a ribbed clear-glass shade shaped like an upturned bell, open at the bottom, with a bare pear-shaped bulb inside. Brass darkened to brown with green at the screw ring, the glass clouded with dust at the rim. The plate is fixed with two flat screws; one is a newer, brighter screw than the other.",
+  "refs": [],
+  "status": "draft",
+  "url": ""
+ }
+}

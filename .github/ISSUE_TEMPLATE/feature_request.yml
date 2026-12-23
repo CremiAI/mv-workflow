@@ -1,0 +1,22 @@
+name: Idea or improvement
+description: A new skill, a better rule or prompt, a missing option.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to make, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help
+      description: The change you have in mind. Rough is fine.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence (optional)
+      description: >-
+        Rules in the skills are backed by tests recorded in knowledge/recipe-book.md. If you compared prompts or models,
+        say what you tried, on what, and what came out (links to clips welcome).

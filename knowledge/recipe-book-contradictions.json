@@ -1,0 +1,24 @@
+[
+ {
+  "ids": [
+   "AB-18",
+   "PD-61",
+   "AB-19"
+  ],
+  "markdown": "- **AB-18 ↔ PD-61**: Same day, 2026-07-15, about plastic-looking skin: AB-18 says the cause is a prompt that orders smoothing and only then forbids it, «not the model» (fixed by deleting the assertive wording); PD-61 says adding a ban sentence does nothing because «the real lever is the MODEL», and real skin needs a different image model.\n  - Suggestion: Both rows agree that adding a ban sentence is useless; they differ on the lever. AB-18 has an A/B of 18 images on the same gpt-image-2 and its fix has shipped; PD-61 gives no sample size; AB-19 shows the model also plays a part (nano-banana-2 is waxier than gpt-image-2). Record it as: delete the words that order smoothing AND keep gpt-image-2; correct PD-61's sentence «the real lever is the MODEL»."
+ },
+ {
+  "ids": [
+   "SP-32",
+   "STD-32"
+  ],
+  "markdown": "- **SP-32 ↔ STD-32**: SP-32 (2026-11-09) says every threshold of the Live type is unmeasured desk research, and «singing coverage 75–92%» is borrowed from a different MV set; STD-32 (2026-11-10) says the Live singing-coverage criterion already has a threshold measured on real MVs (≥90%, real performance MVs 92%), yet its own implication states a target range of 75–92%.\n  - Suggestion: STD-32 is newer and has a measurement for exactly one criterion (B3 ≥90%); SP-32 should take B3 off its «unmeasured» list. The 75–92% range in STD-32's implication is still a borrowed number — change it to ≥90% or cite the source."
+ },
+ {
+  "ids": [
+   "AB-42",
+   "SP-38"
+  ],
+  "markdown": "- **AB-42 ↔ SP-38**: AB-42 (2026-10-23): Lyrics Loop background clips on MiniMax H3 are much livelier when the motion sentence is written per scene (e.g. 1.6 → 7.83; 0.96 → 3.28); SP-38 (2026-10-25): rewriting the prompt rules so Loop clips move more on H3 failed (−9%), because the model's randomness is larger than the effect of the words.\n  - Suggestion: SP-38 is more trustworthy: two arms with n=3 each, and it reports its own within-arm variance; AB-42 is 3 pairs from a single generation, not repeated. Downgrade AB-42 to `unmeasured` and rerun ≥3 clips per arm if the «motion per scene» rule is to be kept."
+ }
+]

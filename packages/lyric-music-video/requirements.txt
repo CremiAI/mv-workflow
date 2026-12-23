@@ -1,0 +1,16 @@
+# Python packages of the lyric-music-video skill, pinned. Do not pip install this into the system Python:
+# `python3 scripts/setup.py` makes the skill's own env (Python 3.11-3.13) and installs it there, with
+# constraints.txt pinning every package these pull in. Tested on macOS (Apple Silicon) and Windows.
+numpy==2.2.6
+Pillow==11.3.0
+imageio-ffmpeg==0.6.0
+faster-whisper==1.2.1
+# PyAV 19 breaks faster-whisper 1.2.1: "open() got an unexpected keyword argument 'metadata_errors'"
+av==16.0.1
+# lyric line starts: CTC forced alignment with torchaudio's MMS_FA model (torch has no Intel-Mac build at 2.8;
+# there the skill falls back to Whisper timing and flags every line)
+torch==2.8.0; sys_platform != "darwin" or platform_machine != "x86_64"
+torchaudio==2.8.0; sys_platform != "darwin" or platform_machine != "x86_64"
+# optional, chosen with setup.py --with / --minimal (tag after "extra:")
+librosa==0.11.0  # extra: librosa  (cuts snap to the beat; installed unless --minimal)
+demucs==4.1.0  # extra: demucs  (voice separation, only for lyric lines that align poorly; --with demucs)

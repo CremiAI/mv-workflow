@@ -1,0 +1,37 @@
+# lyric-music-video package: a real install with scripts/setup.py, then doctor (1 s smoke test) on macOS and Windows.
+# Runs only when the package's install files change (downloads ~1 GB of torch/faster-whisper). No Cremi calls, 0 credits.
+name: lyric-setup
+on:
+  pull_request:
+    paths:
+      - packages/lyric-music-video/requirements.txt
+      - packages/lyric-music-video/constraints.txt
+      - packages/lyric-music-video/scripts/setup.py
+      - packages/lyric-music-video/scripts/doctor.py
+      - packages/lyric-music-video/scripts/_env.py
+      - packages/lyric-music-video/scripts/ctc_align.py
+      - .github/workflows/lyric-setup.yml
+  workflow_dispatch:
+concurrency:
+  group: lyric-setup-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  setup:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: one-command install (minimal) + doctor
+        run: python packages/lyric-music-video/scripts/setup.py --minimal
+      - name: doctor through the re-run-inside-the-env path (_env.py)
+        run: python packages/lyric-music-video/scripts/setup.py doctor

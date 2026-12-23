@@ -1,0 +1,33 @@
+{
+ "idea": "Early morning, a young woman stops at a small coffee kiosk, orders a coffee to go, pays and walks out into the street.",
+ "setting": "a small fictional corner coffee kiosk at dawn, warm interior light, blue street outside, no signage text",
+ "look": "soft natural light, gentle film grain, muted teal and amber",
+ "final_aspect": "16:9",
+ "sheet_style": "",
+ "window": {"from_s": 0.0},
+ "setups": [
+  {"id": "A", "name": "Arriving at the Kiosk", "camera": "locked-off wide shot", "lens": "17mm", "height": "at eye level outside the glass door", "movement": "static camera", "action": "A young woman in a beige coat walks toward the kiosk door", "note": "Locked-off wide from across the street.", "diagram": "Top View", "seconds": 4},
+  {"id": "B", "name": "High-Angle Entrance", "camera": "high-angle medium shot", "lens": "17mm", "height": "high, above the door, tilted down", "movement": "slight tilt down", "action": "She steps through the doorway into the kiosk", "note": "High angle from inside the entrance.", "diagram": "Side View", "seconds": 4},
+  {"id": "C", "name": "Back-Mounted Walk", "camera": "snorricam back-mounted medium shot", "lens": "24mm", "height": "behind her head, mounted on her back", "movement": "camera moves with her, background slides past", "action": "She walks between shelves of cups and beans", "note": "Buffer setup, reused between inserts.", "diagram": "Side View", "seconds": 6},
+  {"id": "D", "name": "Walking Feet POV", "camera": "POV looking down at her feet", "lens": "17mm", "height": "chest height pointing down", "movement": "handheld walk", "action": "Her white sneakers step across the tiled floor", "note": "Motion blur on the floor tiles.", "diagram": "Side View", "seconds": 4},
+  {"id": "E", "name": "Ordering at the Counter", "camera": "low-angle close-up insert", "lens": "35mm", "height": "low, at counter height", "movement": "slow push in", "action": "Her hand points at the menu board, the barista nods", "note": "Insert, counter-level.", "diagram": "Top View", "seconds": 4},
+  {"id": "F", "name": "Cup POV", "camera": "POV holding a paper cup", "lens": "24mm", "height": "at hand height", "movement": "handheld walk", "action": "She lifts a plain paper cup of coffee, steam rising", "note": "POV, steam backlit.", "diagram": "Side View", "seconds": 4},
+  {"id": "G", "name": "Tap to Pay", "camera": "macro insert", "lens": "35mm", "height": "just above the card reader", "movement": "static camera", "action": "Her phone taps a plain card reader, a small light turns green", "note": "Detail insert, shallow depth.", "diagram": "Top View", "seconds": 4},
+  {"id": "H", "name": "Lid Click", "camera": "extreme close-up insert", "lens": "35mm", "height": "at cup height", "movement": "static camera", "action": "Her fingers press the lid onto the cup", "note": "Quick insert on the beat.", "diagram": "Top View", "seconds": 4},
+  {"id": "I", "name": "Leaving the Kiosk", "camera": "low-angle hero wide", "lens": "17mm", "height": "low, near the pavement", "movement": "static camera, hold", "action": "She walks out into the street and takes the first sip", "note": "Hold long, fade with the music.", "diagram": "Side View", "seconds": 6}
+ ],
+ "shots": [
+  {"setup": "A", "n_beats": 1},
+  {"setup": "B", "n_beats": 2},
+  {"setup": "C", "n_beats": 2},
+  {"setup": "D", "n_beats": 1},
+  {"setup": "C", "n_beats": 1},
+  {"setup": "E", "n_beats": 2},
+  {"setup": "C", "n_beats": 1},
+  {"setup": "F", "n_beats": 1},
+  {"setup": "C", "n_beats": 2},
+  {"setup": "G", "n_beats": 1},
+  {"setup": "H", "n_beats": 2},
+  {"setup": "I", "n_beats": 8, "hold": true}
+ ]
+}

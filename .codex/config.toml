@@ -1,0 +1,7 @@
+# Project settings for Codex. Codex loads this file (and .codex/hooks.json) only after you trust the folder: it asks
+# the first time you open the repo, or run `codex --trust` once. Then approve the money hook in `/hooks`.
+#
+# The Cremi CLI (images, videos, quotes), pip and the model downloads need the network. Codex's default workspace
+# sandbox has none: without this, `cremi doctor` in Codex reports "Connected: no" (measured 2026-12-22, Codex 0.179).
+[sandbox_workspace_write]
+network_access = true

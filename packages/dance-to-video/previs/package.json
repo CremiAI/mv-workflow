@@ -1,0 +1,10 @@
+{
+  "name": "dance-to-video-previs",
+  "private": true,
+  "description": "Clay-render previs of a dance block: Three.js draws in headless Chrome (puppeteer-core), ffmpeg exports the mp4",
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "25.15.0",
+    "three": "0.186.1"
+  }
+}

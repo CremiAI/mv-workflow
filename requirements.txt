@@ -1,0 +1,18 @@
+# The repo venv: python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
+# Known to work 2026-11-25 (Python 3.12): numpy 1.26.4 · scipy 1.17.1 · librosa 0.11.0 · soundfile 0.13.1 ·
+# torch 2.12.0 · torchaudio 2.11.0 · beat_this 1.1.0 @9d787b9.
+# Core: clip measurements, publish gate, edit, LUT looks
+numpy>=1.26,<2.3
+scipy>=1.11
+opencv-python-headless>=4.9
+scikit-learn>=1.4
+librosa>=0.11,<0.12
+soundfile>=0.12
+# Lip-sync offset measurement (mv-edit measure-lipsync-offset.py): mouth opening via FaceLandmarker; pulls in
+# opencv-contrib-python (same cv2, runs alongside the headless build — measured 2026-11-26, mediapipe 1.2.3 + opencv 5.1,
+# Python 3.13). Vocal separation uses torch below.
+mediapipe>=0.10.14
+# Step 1 song analysis (HDemucs vocal separation, CTC word alignment, downbeats) — heavy (~2 GB)
+torch>=2.5
+torchaudio>=2.5
+beat_this @ git+https://github.com/CPJKU/beat_this@9d787b9797eaa325856a20897187734175467074

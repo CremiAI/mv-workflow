@@ -1,0 +1,364 @@
+{
+ "schema": "mv-song/1",
+ "source": {
+  "file": "song.mp3",
+  "title": "Porch Light (example)",
+  "sha1": null,
+  "duration_ms": 24000
+ },
+ "duration_ms": 24000,
+ "bpm": 96.0,
+ "bpm_felt": 96.0,
+ "bpm_candidates": [
+  96.0,
+  192.0
+ ],
+ "beat_engine": "librosa",
+ "downbeat_phase_reliable": true,
+ "beats_ms": [
+  0,
+  625,
+  1250,
+  1875,
+  2500,
+  3125,
+  3750,
+  4375,
+  5000,
+  5625,
+  6250,
+  6875,
+  7500,
+  8125,
+  8750,
+  9375,
+  10000,
+  10625,
+  11250,
+  11875,
+  12500,
+  13125,
+  13750,
+  14375,
+  15000,
+  15625,
+  16250,
+  16875,
+  17500,
+  18125,
+  18750,
+  19375,
+  20000,
+  20625,
+  21250,
+  21875,
+  22500,
+  23125,
+  23750
+ ],
+ "downbeats_ms": [
+  0,
+  2500,
+  5000,
+  7500,
+  10000,
+  12500,
+  15000,
+  17500,
+  20000,
+  22500
+ ],
+ "sections": [
+  {
+   "id": 0,
+   "label": "intro",
+   "label_source": "human",
+   "group": "A",
+   "start_ms": 0,
+   "end_ms": 7500,
+   "has_vocal": false,
+   "lines": []
+  },
+  {
+   "id": 1,
+   "label": "verse",
+   "label_source": "human",
+   "group": "B",
+   "start_ms": 7500,
+   "end_ms": 15000,
+   "has_vocal": true,
+   "lines": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "label": "chorus",
+   "label_source": "human",
+   "group": "C",
+   "start_ms": 15000,
+   "end_ms": 24000,
+   "has_vocal": true,
+   "lines": [
+    2,
+    3
+   ],
+   "hook_lines": [
+    "I keep the screen door open"
+   ]
+  }
+ ],
+ "vocal_in_ms": 8000,
+ "vocal_out_ms": 21200,
+ "vocal_activity": [
+  {
+   "start_ms": 8000,
+   "end_ms": 13800
+  },
+  {
+   "start_ms": 15200,
+   "end_ms": 21200
+  }
+ ],
+ "vocal_pauses": [
+  {
+   "start_ms": 0,
+   "end_ms": 8000
+  },
+  {
+   "start_ms": 13800,
+   "end_ms": 15200
+  },
+  {
+   "start_ms": 21200,
+   "end_ms": 24000
+  }
+ ],
+ "hook_lines": [],
+ "lyrics_source": "user",
+ "lyric_lines": [
+  {
+   "text": "Porch light on, the moths come home",
+   "start_ms": 8000,
+   "end_ms": 10400,
+   "section": 1,
+   "line_src": "whisper",
+   "words": [
+    {
+     "text": "Porch",
+     "start_ms": 8000,
+     "end_ms": 8342,
+     "src": "ctc"
+    },
+    {
+     "text": "light",
+     "start_ms": 8342,
+     "end_ms": 8684,
+     "src": "ctc"
+    },
+    {
+     "text": "on,",
+     "start_ms": 8684,
+     "end_ms": 9026,
+     "src": "ctc"
+    },
+    {
+     "text": "the",
+     "start_ms": 9026,
+     "end_ms": 9368,
+     "src": "ctc"
+    },
+    {
+     "text": "moths",
+     "start_ms": 9368,
+     "end_ms": 9710,
+     "src": "ctc"
+    },
+    {
+     "text": "come",
+     "start_ms": 9710,
+     "end_ms": 10052,
+     "src": "ctc"
+    },
+    {
+     "text": "home",
+     "start_ms": 10052,
+     "end_ms": 10394,
+     "src": "ctc"
+    }
+   ]
+  },
+  {
+   "text": "Your coat still hangs where you left it",
+   "start_ms": 10600,
+   "end_ms": 13800,
+   "section": 1,
+   "line_src": "whisper",
+   "words": [
+    {
+     "text": "Your",
+     "start_ms": 10600,
+     "end_ms": 11000,
+     "src": "ctc"
+    },
+    {
+     "text": "coat",
+     "start_ms": 11000,
+     "end_ms": 11400,
+     "src": "ctc"
+    },
+    {
+     "text": "still",
+     "start_ms": 11400,
+     "end_ms": 11800,
+     "src": "ctc"
+    },
+    {
+     "text": "hangs",
+     "start_ms": 11800,
+     "end_ms": 12200,
+     "src": "ctc"
+    },
+    {
+     "text": "where",
+     "start_ms": 12200,
+     "end_ms": 12600,
+     "src": "ctc"
+    },
+    {
+     "text": "you",
+     "start_ms": 12600,
+     "end_ms": 13000,
+     "src": "ctc"
+    },
+    {
+     "text": "left",
+     "start_ms": 13000,
+     "end_ms": 13400,
+     "src": "ctc"
+    },
+    {
+     "text": "it",
+     "start_ms": 13400,
+     "end_ms": 13800,
+     "src": "ctc"
+    }
+   ]
+  },
+  {
+   "text": "I keep the screen door open",
+   "start_ms": 15200,
+   "end_ms": 17600,
+   "section": 2,
+   "line_src": "whisper",
+   "words": [
+    {
+     "text": "I",
+     "start_ms": 15200,
+     "end_ms": 15600,
+     "src": "ctc"
+    },
+    {
+     "text": "keep",
+     "start_ms": 15600,
+     "end_ms": 16000,
+     "src": "ctc"
+    },
+    {
+     "text": "the",
+     "start_ms": 16000,
+     "end_ms": 16400,
+     "src": "ctc"
+    },
+    {
+     "text": "screen",
+     "start_ms": 16400,
+     "end_ms": 16800,
+     "src": "ctc"
+    },
+    {
+     "text": "door",
+     "start_ms": 16800,
+     "end_ms": 17200,
+     "src": "ctc"
+    },
+    {
+     "text": "open",
+     "start_ms": 17200,
+     "end_ms": 17600,
+     "src": "ctc"
+    }
+   ]
+  },
+  {
+   "text": "in case the evening brings you back",
+   "start_ms": 17800,
+   "end_ms": 21200,
+   "section": 2,
+   "line_src": "whisper",
+   "words": [
+    {
+     "text": "in",
+     "start_ms": 17800,
+     "end_ms": 18285,
+     "src": "ctc"
+    },
+    {
+     "text": "case",
+     "start_ms": 18285,
+     "end_ms": 18770,
+     "src": "ctc"
+    },
+    {
+     "text": "the",
+     "start_ms": 18770,
+     "end_ms": 19255,
+     "src": "ctc"
+    },
+    {
+     "text": "evening",
+     "start_ms": 19255,
+     "end_ms": 19740,
+     "src": "ctc"
+    },
+    {
+     "text": "brings",
+     "start_ms": 19740,
+     "end_ms": 20225,
+     "src": "ctc"
+    },
+    {
+     "text": "you",
+     "start_ms": 20225,
+     "end_ms": 20710,
+     "src": "ctc"
+    },
+    {
+     "text": "back",
+     "start_ms": 20710,
+     "end_ms": 21195,
+     "src": "ctc"
+    }
+   ]
+  }
+ ],
+ "cut_windows": [
+  {
+   "pause": [
+    13800,
+    15200
+   ],
+   "beats_in_pause": [
+    14375,
+    15000
+   ]
+  }
+ ],
+ "checks": {
+  "lines": 4,
+  "warnings": [],
+  "human_checked": true,
+  "made_at": "2026-12-22T00:00:00Z"
+ }
+}

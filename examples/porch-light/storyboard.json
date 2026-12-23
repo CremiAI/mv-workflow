@@ -1,0 +1,221 @@
+{
+  "slug": "porch-light",
+  "mv_type": "no_lipsync",
+  "template": "A",
+  "video_model": "minimax-h3",
+  "aspect_ratio": "16:9",
+  "song": "song.json",
+  "style": "Cinematic live-action film, natural skin texture, a quiet small-town porch in late summer",
+  "look": "Film-like image: fine organic grain, soft highlight roll-off, rich blacks that keep a little detail, shallow depth of field with the background in soft blur, gentle halation around practical lights.",
+  "scenes": [
+    {
+      "id": "S01",
+      "chapter": 1,
+      "section": "intro",
+      "title": "The light comes on",
+      "audio_start_ms": 0,
+      "audio_end_ms": 7500,
+      "performance": "visual",
+      "characters": [
+        "Mara"
+      ],
+      "wardrobe": [
+        "Mara cardigan"
+      ],
+      "locations": [
+        "Porch"
+      ],
+      "elements": [
+        "Porch light"
+      ],
+      "description": "Dusk. Mara steps out of the house with a cup of tea and reaches up to the porch light.\nAction: Mara switches on the porch light and the first moths circle it.\nState: Mara under the lit porch light, cup in hand; sky deep blue; screen door half open behind her.",
+      "mission": {
+        "beat": "chapter 1",
+        "role": "setup",
+        "agent": "Mara",
+        "before": "the porch dark at dusk",
+        "after": "the porch light on, moths arriving"
+      },
+      "continues_from": null,
+      "concept_use": "",
+      "hero_frame": "",
+      "double": "",
+      "choreography": "",
+      "lyrics": "",
+      "shots": [
+        {
+          "start": 0,
+          "end": 5.0
+        },
+        {
+          "start": 5.0,
+          "end": 7.5
+        }
+      ],
+      "image": {
+        "mode": "scene_ref",
+        "prompt": "@Mara in @Mara cardigan stands on @Porch at dusk, one hand on the switch of @Porch light, which has just come on; a cup of tea in her other hand; the sky deep blue behind the porch posts."
+      },
+      "video": {
+        "scene": "Mara switches on the porch light at dusk and watches the first moths arrive.",
+        "cast_and_set": "One person: @Mara in @Mara cardigan. @Porch at dusk, @Porch light above the door.",
+        "first_frame": "Mara in the doorway at the centre of the frame, pushing the screen door open with her shoulder, the cup in both hands, the porch light still off.",
+        "shots": [
+          {
+            "text": "Wide shot at porch-rail height from the yard, the camera holds still on the whole porch, the screen door in the centre and @Porch light dark above it. @Mara pushes the screen door open with her shoulder and steps out onto the boards, a white cup of tea held in both hands against her chest; she breathes out slowly, her shoulders settle, and her slippers scuff once on the grey boards. She shifts the cup to her left hand, reaches up with her right and presses the switch beside the door frame. @Porch light comes on with a small flicker and steadies, a warm circle spreading over the boards, the rail and the side of her face, while the screen door swings back behind her and taps against the frame. She lowers her hand and stays under the light, weight on her back foot, looking out toward the dark road.",
+            "sound": "the screen door creaks"
+          },
+          {
+            "text": "a medium close-up of @Mara under the light; the camera moves slowly and steadily in from her shoulders and comes to rest on a close-up of her face. She tips her head back and looks up at the bulb as the first two moths arrive and circle it, their shadows flicking across her cheek. Her pale eyes narrow against the glare, the laugh lines at their corners deepen, and the corner of her mouth lifts for a moment and falls again. She draws a slow breath, the steam from the cup rising past her chin and bending away in the still air, her thumb rubbing once along the rim of the cup. Behind her, out of focus, the sky is a deep blue and the screen door rests half open, the hall beyond it dark.",
+            "sound": "crickets"
+          }
+        ],
+        "physics": "Steam rises from the cup and bends in the evening air.",
+        "light": "The porch bulb is the only warm source; cool blue sky fill.",
+        "keep": ""
+      }
+    },
+    {
+      "id": "S02",
+      "chapter": 1,
+      "section": "verse",
+      "title": "The coat on the hook",
+      "audio_start_ms": 7500,
+      "audio_end_ms": 15000,
+      "performance": "visual",
+      "characters": [
+        "Mara"
+      ],
+      "wardrobe": [
+        "Mara cardigan"
+      ],
+      "locations": [
+        "Porch"
+      ],
+      "elements": [
+        "Porch light"
+      ],
+      "description": "Mara looks back through the screen door at a man's coat on the hook.\nAction: Mara touches the sleeve of the coat on the hook inside the door.\nState: Mara's hand on the coat sleeve; the porch light behind her; the tea cooling on the rail.",
+      "mission": {
+        "beat": "chapter 1",
+        "role": "turn",
+        "agent": "Mara",
+        "before": "the porch light on, moths arriving",
+        "after": "her hand on the coat sleeve"
+      },
+      "continues_from": {
+        "scene": "S01",
+        "carry": "the porch light on, the tea on the rail",
+        "mode": "state"
+      },
+      "concept_use": "",
+      "hero_frame": "",
+      "double": "",
+      "choreography": "",
+      "lyrics": "",
+      "shots": [
+        {
+          "start": 0,
+          "end": 2.5
+        },
+        {
+          "start": 2.5,
+          "end": 7.5
+        }
+      ],
+      "image": {
+        "mode": "scene_ref",
+        "prompt": "Inside the screen door of @Porch, @Mara in @Mara cardigan rests her hand on the sleeve of a man's tweed coat hanging on a hook; @Porch light glows behind her through the mesh."
+      },
+      "video": {
+        "scene": "Mara turns back to the door and touches the sleeve of the coat that still hangs there.",
+        "cast_and_set": "One person: @Mara in @Mara cardigan. The hall just inside @Porch, a man's brown tweed coat on a brass hook.",
+        "first_frame": "The tweed coat on its hook just inside the screen door, centre frame, the lit porch beyond the mesh; Mara not yet in frame.",
+        "shots": [
+          {
+            "text": "Close-up of a man's brown tweed coat hanging on a brass hook on the hall wall just inside the screen door; the camera holds still at chest height. The coat hangs heavy and a little crooked, one sleeve folded against the wall, a worn patch at the elbow and a button missing from the cuff. Warm light from @Porch light falls through the screen mesh onto it in a soft grid of tiny squares, and the edge of the coat moves very slightly in the air from the door. Beyond the mesh, out of focus, two moths tick against the bulb and the dark blue evening sky fills the top of the frame, while a thin thread of steam from the cup on the porch rail drifts across the light.",
+            "sound": "moths against the bulb"
+          },
+          {
+            "text": "a medium shot of @Mara stepping in through the screen door; the camera follows her hand at a slow walking pace from the door handle to the coat and settles on her hand and face together in one frame. She has set the cup down on the rail outside; she stops in front of the coat, her breath catching once, her shoulders rising and then falling. She lifts her right hand and lays her fingertips on the tweed sleeve, then closes her hand around the cuff and holds it, her thumb moving slowly over the worn cloth. Her eyes stay on the sleeve, brows drawn together, her jaw set and her lips pressed thin; after a beat her head tilts to one side as if she is listening. The screen door eases shut behind her on its spring, the warm porch light now coming through the mesh across her back and the coat.",
+            "sound": "the floorboards settle"
+          }
+        ],
+        "physics": "The coat sways very slightly when she touches it.",
+        "light": "Warm porch light through the screen mesh, the hall dark.",
+        "keep": ""
+      }
+    },
+    {
+      "id": "S03",
+      "chapter": 1,
+      "section": "chorus",
+      "title": "The door stays open",
+      "audio_start_ms": 15000,
+      "audio_end_ms": 24000,
+      "performance": "visual",
+      "characters": [
+        "Mara"
+      ],
+      "wardrobe": [
+        "Mara cardigan"
+      ],
+      "locations": [
+        "Porch"
+      ],
+      "elements": [
+        "Porch light"
+      ],
+      "description": "Mara props the screen door open with a chair and sits facing the road.\nAction: Mara props the screen door open and sits down to wait, facing the dark road.\nState: Mara seated by the open door under the porch light; the road dark; moths around the bulb.",
+      "mission": {
+        "beat": "chapter 1",
+        "role": "payoff",
+        "agent": "Mara",
+        "before": "her hand on the coat sleeve",
+        "after": "the door open, Mara waiting under the light"
+      },
+      "continues_from": {
+        "scene": "S02",
+        "carry": "the porch light on",
+        "mode": "state"
+      },
+      "concept_use": "",
+      "hero_frame": "Mara seated by the open door, the porch light the only light on the street; the door propped open.",
+      "double": "",
+      "choreography": "",
+      "lyrics": "",
+      "shots": [
+        {
+          "start": 0,
+          "end": 2.5
+        },
+        {
+          "start": 2.5,
+          "end": 9.0
+        }
+      ],
+      "image": {
+        "mode": "scene_ref",
+        "prompt": "@Mara in @Mara cardigan sits on a kitchen chair beside the propped-open screen door of @Porch, facing the dark road; @Porch light above her with moths circling."
+      },
+      "video": {
+        "scene": "Mara props the screen door open and sits to wait, watching the dark road.",
+        "cast_and_set": "One person: @Mara in @Mara cardigan. @Porch at night, @Porch light above the door.",
+        "first_frame": "Mara in the screen doorway, left third, pulling a wooden kitchen chair out onto the porch, the porch light on above her.",
+        "shots": [
+          {
+            "text": "Wide shot from the yard at porch-rail height; the camera holds still on the whole porch, @Porch light the only warm light in the frame. @Mara drags a wooden kitchen chair out through the screen door, its legs scraping on the boards, and sets it against the open door so the door stays propped wide. She straightens with one hand on the chair back, breathes out, her shoulders dropping, and lowers herself onto the seat, turning to face the road. Moths circle the bulb above her in small loops, their shadows sliding over the rail, and her cardigan settles around her as she sits back.",
+            "sound": "chair legs on wood"
+          },
+          {
+            "text": "a slow push-in from the end of the gravel path toward @Mara on the porch; the camera moves at a slow constant speed along the path at eye level and settles on a medium close-up of her seated by the open door. She sits upright with her hands folded in her lap, the cup of tea beside her on the rail, her gaze fixed on the dark road just to the left of the camera. As the camera nears, her chest rises and falls in slow breaths, her fingers loosen and tighten once, and a strand of grey hair lifts from her temple in the air and falls back. Her eyes blink slowly and stay on the road, the lines around them soft, the corner of her mouth relaxing into the hint of a patient smile. The porch light holds a small warm island around her while the yard, the path and the sky fall away into deep night blue, the moths circling above her head.",
+            "sound": "distant crickets"
+          }
+        ],
+        "physics": "Moths circle the bulb; the screen door rests against the chair.",
+        "light": "One warm porch bulb, everything else falls to night blue.",
+        "keep": ""
+      }
+    }
+  ]
+}

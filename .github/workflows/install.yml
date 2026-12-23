@@ -1,0 +1,58 @@
+# The one-line installer on a fresh macOS and Windows runner: install.sh / install.ps1 exactly as a user pipes them,
+# cloning this checkout instead of GitHub (the repo may still be private). Sign-in needs a person (browser Allow), so
+# the check accepts "cremi logged in" as missing; on Windows also the UTF-8 system setting (a restart, known issue #14).
+# Downloads ~5 GB (torch + song-analysis models); runs only
+# when the install path changes. No Cremi calls, 0 credits.
+name: install
+on:
+  pull_request:
+    paths:
+      - install.sh
+      - install.ps1
+      - scripts/doctor.*
+      - scripts/_doctor_*.py
+      - scripts/_venv_python.py
+      - requirements.txt
+      - .github/workflows/install.yml
+  workflow_dispatch:
+concurrency:
+  group: install-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: one-line install (macOS)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          start=$(date +%s)
+          CREMI_MV_REPO="$GITHUB_WORKSPACE" bash -c 'cat install.sh | bash -s -- --dir "$RUNNER_TEMP/cmw"' | tee "$RUNNER_TEMP/install.log"
+          echo "INSTALL_SECONDS=$(( $(date +%s) - start ))"
+      - name: one-line install (Windows)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $start = Get-Date
+          $env:CREMI_MV_REPO = $env:GITHUB_WORKSPACE
+          $env:CREMI_MV_DIR = Join-Path $env:RUNNER_TEMP 'cmw'
+          Get-Content -Raw install.ps1 | Invoke-Expression
+          Write-Output ("INSTALL_SECONDS=" + [int]((Get-Date) - $start).TotalSeconds)
+          $global:LASTEXITCODE = 0  # "not ready" is judged by the next step
+      - name: only the sign-in is left (Windows also the UTF-8 setting)
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP/cmw"
+          export PATH="$PATH:$(npm prefix -g 2>/dev/null)/bin:$HOME/.cremi/bin:$APPDATA/npm"
+          py=python3; command -v python3 >/dev/null && python3 -c 'import sys; sys.exit(sys.version_info < (3, 10))' || py=python
+          "$py" -X utf8 -I scripts/doctor.py | tee doctor.txt || true
+          missing=$(grep -E '^  MISSING' doctor.txt | grep -v -e 'logged in' -e 'UTF-8' || true)
+          if [ -n "$missing" ]; then echo "still missing after the installer:"; echo "$missing"; exit 1; fi

@@ -1,0 +1,631 @@
+{
+ "title": "Wish You Were Here",
+ "artist": "Luna Vale",
+ "song": "song.mp3",
+ "fps": 30,
+ "output_name": "Luna_Vale_Wish_You_Were_Here",
+ "credit_cap": 700,
+ "video": {
+  "model": "kling-2.5-turbo-pro",
+  "duration": 5,
+  "aspect_ratio": "16:9",
+  "credits_per_clip": 35
+ },
+ "shots": [
+  {
+   "n": 1,
+   "name": "street_walk_away",
+   "section": "Intro",
+   "image_url": "https://example.com/keyframes/shot-01.png",
+   "motion": "Camera slowly follows behind her as she walks away down the golden cobblestone street, smooth steady tracking shot, hair swaying with each step, sun flare softly pulsing."
+  },
+  {
+   "n": 2,
+   "name": "bedroom_sit",
+   "section": "Verse 1",
+   "image_url": "https://example.com/keyframes/shot-02.png",
+   "motion": "Locked camera with a very slow push in. She sits on the bed listening to music, loose strands of hair drift in a soft breeze, she breathes slowly, blinks softly, her gaze drifts toward the window, the sheer curtain sways, dust floats in the golden sunbeam."
+  },
+  {
+   "n": 3,
+   "name": "window_closeup",
+   "section": "Verse 1",
+   "image_url": "https://example.com/keyframes/shot-03.png",
+   "motion": "Slow gentle push in on her face. Eyes closed, she presses the headphone a little closer and slightly sways her head to the music, then slowly opens her eyes with a wistful look; striped sunlight shifts softly across her face as the curtain moves."
+  },
+  {
+   "n": 4,
+   "name": "phone_booth",
+   "section": "Verse 1",
+   "image_url": "https://example.com/keyframes/shot-04.png",
+   "motion": "Locked camera with a very slow push in. She leans in the phone booth holding the receiver to her ear, listening, she slowly shifts her weight against the glass, blinks softly and lowers her gaze with quiet longing, a breeze moves loose strands of her hair, warm golden sunlight flickers through the glass panes."
+  },
+  {
+   "n": 5,
+   "name": "rooftop_sunset",
+   "section": "Pre-chorus",
+   "image_url": "https://example.com/keyframes/shot-05.png",
+   "motion": "Slow cinematic orbit around her from profile toward three-quarter view. She sits on the rooftop ledge hugging her knees, wind blowing her long hair, she slowly lowers her gaze then looks back at the hazy sunset skyline, lens flare drifting."
+  },
+  {
+   "n": 6,
+   "name": "sidewalk_low_angle",
+   "section": "Chorus",
+   "image_url": "https://example.com/keyframes/shot-06.png",
+   "motion": "Low-angle camera smoothly moving backward as she walks toward it along the sunny sidewalk, hair flowing in the breeze, calm wistful expression, sunlight flickering through the trees."
+  },
+  {
+   "n": 7,
+   "name": "shop_windows",
+   "section": "Chorus",
+   "image_url": "https://example.com/keyframes/shot-07.png",
+   "motion": "Smooth side tracking shot moving with her as she walks past the shop windows, her reflection gliding along the glass beside her, she glances at her own reflection, warm reflections sliding across frame."
+  },
+  {
+   "n": 8,
+   "name": "hand_on_glass",
+   "section": "Chorus",
+   "image_url": "https://example.com/keyframes/shot-08.png",
+   "motion": "Locked macro shot. Her fingertips press slowly against the misty glass, a raindrop trickles down, focus gently racks from the hand to her blurred face behind it, city bokeh lights twinkle softly."
+  },
+  {
+   "n": 9,
+   "name": "train_window",
+   "section": "Verse 2",
+   "image_url": "https://example.com/keyframes/shot-09.png",
+   "motion": "Locked medium close-up inside the moving train. She rests her head on the window, golden light and tree shadows flicker rapidly across her face, the countryside streams past outside, she blinks slowly and her eyes glisten."
+  },
+  {
+   "n": 10,
+   "name": "stairs_eyelevel",
+   "section": "Verse 2",
+   "image_url": "https://example.com/keyframes/shot-10.png",
+   "motion": "Very slow push in toward her face. She sits on the stairs looking into the lens with a calm, warm gaze, lips relaxed and closed, a soft breeze moves the strand of hair across her cheek, she blinks slowly and her eyes soften, dappled sunlight shifts gently on the steps."
+  },
+  {
+   "n": 11,
+   "name": "night_street",
+   "section": "Pre-chorus",
+   "image_url": "https://example.com/keyframes/shot-11.png",
+   "motion": "Handheld camera moving backward in front of her as she walks along the night street, streetlight bokeh drifting behind, blurred passers-by crossing the foreground, warm shop light sliding across her face."
+  },
+  {
+   "n": 12,
+   "name": "cafe_window",
+   "section": "Chorus 2",
+   "image_url": "https://example.com/keyframes/shot-12.png",
+   "motion": "Locked camera outside the cafe window. Raindrops slowly trickle down the glass in the foreground, soft steam rises from the coffee cups, the candle flickers, she rests her chin on her hand gazing out, blinks slowly and lets out a quiet sigh, warm amber lights glow inside."
+  },
+  {
+   "n": 13,
+   "name": "pier_dusk",
+   "section": "Chorus 2",
+   "image_url": "https://example.com/keyframes/shot-13.png",
+   "motion": "Slow push in from over her shoulder toward the sea. She leans on the pier railing, sea breeze lifting her long hair, gentle waves rolling, the sun sinking into the pastel horizon, she slowly turns her head a little more in profile."
+  },
+  {
+   "n": 14,
+   "name": "field_spin",
+   "section": "Bridge",
+   "image_url": "https://example.com/keyframes/shot-14.png",
+   "motion": "Slow circling camera around her in the golden grass field. She turns slowly with arms out, eyes closed, face to the sun, hair flowing in the wind, grass swaying, floating seeds glittering in the backlight, lens flare."
+  },
+  {
+   "n": 15,
+   "name": "bed_night_photo",
+   "section": "Final chorus",
+   "image_url": "https://example.com/keyframes/shot-15.png",
+   "motion": "Locked close-up with a very slow push in. She lies on the bed gazing at the faded photo, her thumb gently strokes its edge, she blinks slowly and a single tear forms, lamp light flickers softly, moonlight from the window."
+  },
+  {
+   "n": 16,
+   "name": "outro_soft_smile",
+   "section": "Outro",
+   "image_url": "https://example.com/keyframes/shot-16.png",
+   "motion": "Very slow push in. She sits on the bed with the headphones around her neck, holding the same calm, gentle expression with lips softly closed, looking into the lens, she blinks slowly once, a light breeze moves strands of her hair, then she slowly lowers her eyes, morning light glowing through the curtains, dust floating."
+  }
+ ],
+ "edl": [
+  [
+   0.0,
+   1,
+   0
+  ],
+  [
+   7.4,
+   2,
+   0
+  ],
+  [
+   12.0,
+   3,
+   0
+  ],
+  [
+   16.5,
+   4,
+   0
+  ],
+  [
+   20.2,
+   5,
+   0
+  ],
+  [
+   27.3,
+   6,
+   0
+  ],
+  [
+   31.6,
+   8,
+   0
+  ],
+  [
+   34.0,
+   7,
+   0
+  ],
+  [
+   38.3,
+   12,
+   0
+  ],
+  [
+   42.8,
+   13,
+   0
+  ],
+  [
+   47.6,
+   14,
+   1
+  ],
+  [
+   52.5,
+   2,
+   1
+  ],
+  [
+   57.1,
+   9,
+   0
+  ],
+  [
+   61.0,
+   10,
+   0
+  ],
+  [
+   65.4,
+   4,
+   1
+  ],
+  [
+   70.4,
+   3,
+   1
+  ],
+  [
+   73.9,
+   5,
+   1
+  ],
+  [
+   78.2,
+   11,
+   0
+  ],
+  [
+   81.4,
+   6,
+   1
+  ],
+  [
+   85.5,
+   8,
+   1
+  ],
+  [
+   87.7,
+   12,
+   1
+  ],
+  [
+   92.0,
+   7,
+   1
+  ],
+  [
+   96.4,
+   13,
+   1
+  ],
+  [
+   101.2,
+   1,
+   1
+  ],
+  [
+   106.1,
+   15,
+   0
+  ],
+  [
+   110.6,
+   9,
+   1
+  ],
+  [
+   116.8,
+   14,
+   0
+  ],
+  [
+   121.0,
+   10,
+   1
+  ],
+  [
+   125.9,
+   14,
+   1
+  ],
+  [
+   129.9,
+   13,
+   0
+  ],
+  [
+   133.6,
+   11,
+   1
+  ],
+  [
+   137.1,
+   6,
+   0
+  ],
+  [
+   140.7,
+   8,
+   0
+  ],
+  [
+   143.1,
+   12,
+   0
+  ],
+  [
+   147.3,
+   11,
+   0
+  ],
+  [
+   151.6,
+   15,
+   1
+  ],
+  [
+   156.0,
+   9,
+   0
+  ],
+  [
+   162.5,
+   2,
+   0
+  ],
+  [
+   167.0,
+   3,
+   0
+  ],
+  [
+   171.4,
+   16,
+   0
+  ]
+ ],
+ "title_cards": [
+  [
+   0.4,
+   2.45
+  ],
+  [
+   47.0,
+   52.2
+  ],
+  [
+   175.2,
+   181.0
+  ]
+ ],
+ "cx": {
+  "2": 0.74,
+  "5": 0.45,
+  "8": 0.45,
+  "13": 0.5
+ },
+ "cx_full": {
+  "1": 0.48,
+  "2": 0.7,
+  "3": 0.55,
+  "4": 0.57,
+  "5": 0.42,
+  "6": 0.5,
+  "7": 0.51,
+  "8": 0.6,
+  "9": 0.48,
+  "10": 0.5,
+  "11": 0.47,
+  "12": 0.47,
+  "13": 0.5,
+  "14": 0.55,
+  "15": 0.45,
+  "16": 0.5
+ },
+ "sections": [
+  {
+   "start": 0,
+   "kind": "intro"
+  },
+  {
+   "start": 7.4,
+   "kind": "verse"
+  },
+  {
+   "start": 20.2,
+   "kind": "pre"
+  },
+  {
+   "start": 27.3,
+   "kind": "chorus"
+  },
+  {
+   "start": 47.6,
+   "kind": "break"
+  },
+  {
+   "start": 57.1,
+   "kind": "verse"
+  },
+  {
+   "start": 73.9,
+   "kind": "pre"
+  },
+  {
+   "start": 81.4,
+   "kind": "chorus"
+  },
+  {
+   "start": 101.2,
+   "kind": "break"
+  },
+  {
+   "start": 116.8,
+   "kind": "bridge"
+  },
+  {
+   "start": 133.6,
+   "kind": "pre"
+  },
+  {
+   "start": 137.1,
+   "kind": "chorus"
+  },
+  {
+   "start": 162.5,
+   "kind": "outro"
+  }
+ ],
+ "shorts": [
+  {
+   "name": "1_chorus_hook",
+   "in": 27.2,
+   "out": 57.0,
+   "cuts": [
+    [
+     27.2,
+     14,
+     1,
+     null
+    ],
+    [
+     30.2,
+     3,
+     1,
+     "smoothleft"
+    ],
+    [
+     31.7,
+     8,
+     0,
+     "smoothup"
+    ],
+    [
+     34.05,
+     13,
+     1,
+     "smoothright"
+    ],
+    [
+     36.65,
+     6,
+     0,
+     "fadewhite"
+    ],
+    [
+     38.4,
+     15,
+     1,
+     "smoothleft"
+    ],
+    [
+     40.85,
+     12,
+     0,
+     "smoothup"
+    ],
+    [
+     42.8,
+     5,
+     1,
+     "smoothright"
+    ],
+    [
+     47.6,
+     10,
+     0,
+     "fadeslow"
+    ],
+    [
+     52.55,
+     16,
+     0,
+     "fade"
+    ]
+   ]
+  },
+  {
+   "name": "2_feel_you",
+   "in": 70.4,
+   "out": 99.4,
+   "cuts": [
+    [
+     70.4,
+     9,
+     0,
+     null
+    ],
+    [
+     73.9,
+     11,
+     1,
+     "fadeblack"
+    ],
+    [
+     78.2,
+     2,
+     1,
+     "fade"
+    ],
+    [
+     81.4,
+     6,
+     1,
+     "fadewhite"
+    ],
+    [
+     83.3,
+     4,
+     0,
+     "smoothleft"
+    ],
+    [
+     85.5,
+     8,
+     1,
+     "smoothup"
+    ],
+    [
+     87.7,
+     1,
+     0,
+     "smoothright"
+    ],
+    [
+     90.05,
+     7,
+     0,
+     "smoothdown"
+    ],
+    [
+     92.1,
+     15,
+     0,
+     "smoothleft"
+    ],
+    [
+     94.4,
+     13,
+     0,
+     "smoothup"
+    ],
+    [
+     96.45,
+     16,
+     0,
+     "fade"
+    ]
+   ]
+  },
+  {
+   "name": "3_turn_back_time",
+   "in": 116.8,
+   "out": 147.7,
+   "cuts": [
+    [
+     116.8,
+     14,
+     0,
+     null
+    ],
+    [
+     121.0,
+     3,
+     0,
+     "fadeslow"
+    ],
+    [
+     126.0,
+     10,
+     1,
+     "fadeslow"
+    ],
+    [
+     129.9,
+     5,
+     0,
+     "fadeslow"
+    ],
+    [
+     133.55,
+     11,
+     0,
+     "fadeblack"
+    ],
+    [
+     137.1,
+     6,
+     0,
+     "fadewhite"
+    ],
+    [
+     138.6,
+     12,
+     1,
+     "smoothleft"
+    ],
+    [
+     140.75,
+     8,
+     0,
+     "smoothup"
+    ],
+    [
+     143.1,
+     13,
+     1,
+     "smoothright"
+    ],
+    [
+     145.3,
+     16,
+     0,
+     "fade"
+    ]
+   ]
+  }
+ ]
+}
