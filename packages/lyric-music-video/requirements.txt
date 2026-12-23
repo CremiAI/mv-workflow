@@ -9,7 +9,7 @@ faster-whisper==1.2.1
 av==16.0.1
 # lyric line starts: CTC forced alignment with torchaudio's MMS_FA model (torch has no Intel-Mac build at 2.8;
 # there the skill falls back to Whisper timing and flags every line)
-torch==2.8.0; sys_platform != "darwin" or platform_machine != "x86_64"
+torch==2.13.0; sys_platform != "darwin" or platform_machine != "x86_64"
 torchaudio==2.8.0; sys_platform != "darwin" or platform_machine != "x86_64"
 # optional, chosen with setup.py --with / --minimal (tag after "extra:")
 librosa==0.11.0  # extra: librosa  (cuts snap to the beat; installed unless --minimal)
