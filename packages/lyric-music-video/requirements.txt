@@ -2,7 +2,7 @@
 # `python3 scripts/setup.py` makes the skill's own env (Python 3.11-3.13) and installs it there, with
 # constraints.txt pinning every package these pull in. Tested on macOS (Apple Silicon) and Windows.
 numpy==2.2.6
-Pillow==11.3.0
+Pillow==13.0.0
 imageio-ffmpeg==0.6.0
 faster-whisper==1.2.1
 # PyAV 19 breaks faster-whisper 1.2.1: "open() got an unexpected keyword argument 'metadata_errors'"
