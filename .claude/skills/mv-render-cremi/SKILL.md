@@ -15,6 +15,16 @@ description: Use only when working in the cremi-mv-workflow repo (Cremi MV workf
 The first step that spends real money. Clips follow the IMAGE, not the words (STD-35, NG1-03): do not render before the
 images are approved.
 
+## Example
+
+```text
+Render the clips.
+```
+
+Quotes every job first (`cremi-submit.py quote mv/my-song`), shows the total against the cap, and waits. After a yes it
+runs `submit mv/my-song --yes`, polls, and downloads `clips/S01.mp4` and the rest. Every charge lands in
+`spend-log.jsonl`.
+
 ## In / out (project folder `mv/<slug>/`)
 
 | File | Written by | Content |

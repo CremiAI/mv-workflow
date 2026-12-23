@@ -14,6 +14,22 @@ description: Use only when working in the cremi-mv-workflow repo (Cremi MV workf
 
 Step 3 of the MV pipeline. Produces one approved character sheet for each person or animal with a role, plus the text every later step uses to call the right person.
 
+## Example
+
+```text
+Make the character sheet for Mara.
+```
+
+The free part, on the bundled example (copy `examples/porch-light` to
+`mv/porch-light` first):
+
+```bash
+python3 -I .claude/skills/mv-character-sheet/scripts/build_sheet_prompt.py mv/porch-light --only Mara
+```
+
+Writes `assets/characters/mara/prompt.txt` and `assets/sheet-commands.sh`, and prints the price (~29 credits). Nothing
+is drawn until the user has approved a cap.
+
 ## Assumptions (defaults in force)
 - D1: images through the cremi CLI (`gpt-image-2`).
 - D2: no credit cap yet ⇒ **ask for the cap once** before the first paid command, record it in `project.json` `{"credit_cap": N}`, keep the running total in `spend-log.jsonl`.

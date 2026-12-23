@@ -15,6 +15,15 @@ description: Use only when working in the cremi-mv-workflow repo (Cremi MV workf
 Every later step looks up its timings here: concept chapters, scene boundaries, cuts, lyric text. Wrong timings here
 mean a wrong MV. $0, no network calls.
 
+## Example
+
+```text
+Analyse this song: ~/Music/my-song.mp3. The lyrics are in ~/Music/my-song.txt.
+```
+
+Writes `song.json` and `music-timeline.md` in `mv/my-song/`, then lists the lyric lines to check by ear. 0 credits.
+What a finished `song.json` looks like: `examples/porch-light/song.json`.
+
 ## In / out (project folder `mv/<slug>/`)
 
 | File | Written by | Content |

@@ -44,9 +44,9 @@ public repository, so a stray `git push` cannot publish internal history. Clone 
 
 **After the repository is public** (the README badges only render then; while private they show "repo not found"):
 
-- [ ] Open the repo page logged out (private window): the README renders, and all three badges show a value — CI
-      `passing` (the `check` workflow ran on `main`), `license MIT`, `release v<VERSION>` (the GitHub release exists;
-      a tag alone is not enough).
+- [ ] Open the repo page logged out (private window): the README renders, the pictures load, and all four badges show a value —
+      CI `passing` (the `check` workflow ran on `main`), `release v<VERSION>` (the GitHub release exists; a tag alone is
+      not enough), `Cremi CLI v…`, `license MIT`.
 - [ ] `gh release view v<VERSION> -R CremiAI/mv-workflow` shows the notes.
 - [ ] A clean clone passes the newcomer path in `examples/README.md` §1 (0 credits) and
       `python3 scripts/doctor.py` runs.

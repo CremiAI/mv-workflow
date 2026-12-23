@@ -24,7 +24,7 @@ class LintSkills(unittest.TestCase):
         r = run_lint()
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
-    def fixture(self, desc, name="mv-x", agents="`mv-x`", body="> **Repo check first.** Clone it.\n"):
+    def fixture(self, desc, name="mv-x", agents="`mv-x`", body="> **Repo check first.** Clone it.\n\n## Example\n\nSay x.\n"):
         d = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, d, True)
         os.makedirs(os.path.join(d, ".claude", "skills", "mv-x"))
@@ -53,6 +53,11 @@ class LintSkills(unittest.TestCase):
         r = run_lint(self.fixture(GATE + " Make an MV.", body="Run the steps.\n"))
         self.assertEqual(r.returncode, 1)
         self.assertIn("Repo check first", r.stdout)
+
+    def test_missing_example_fails(self):
+        r = run_lint(self.fixture(GATE + " Make an MV.", body="> **Repo check first.** Clone it.\n"))
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("## Example", r.stdout)
 
     def test_wrong_name_fails(self):
         r = run_lint(self.fixture(GATE, name="other"))

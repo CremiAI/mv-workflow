@@ -50,8 +50,8 @@ CI runs the same checks on macOS and Windows for every pull request; it must be 
   minor for new behaviour) and add an entry at the top of [CHANGELOG.md](CHANGELOG.md). A package has its own
   `packages/<package>/VERSION`.
 - **Skills.** A skill's `description` starts with the gate sentence `Use only when working in the cremi-mv-workflow
-  repo`, its body starts with the `Repo check first` paragraph, and it has a row in [AGENTS.md](AGENTS.md).
-  `lint-skills.py` checks all three. Codex and other agents load the skill through a generated pointer in
+  repo`, its body starts with the `Repo check first` paragraph and has an `## Example`, and it has a row in
+  [AGENTS.md](AGENTS.md). `lint-skills.py` checks all four; the layout is in [Writing a skill](#writing-a-skill). Codex and other agents load the skill through a generated pointer in
   `.agents/skills/<name>/` (`scripts/sync-agent-skills.py`; a test fails when it drifts). Test a skill change in
   Claude Code and, when it touches commands or money, in Codex too.
 - **The recipe book.** Rules in the skills cite rows of `knowledge/recipe-book.md`. Edit `knowledge/recipe-book.jsonl`
@@ -63,6 +63,50 @@ CI runs the same checks on macOS and Windows for every pull request; it must be 
 - **Never** write to global config (`~/.claude`, `~/.codex`, …) from a script, and never print tokens.
 - **Commits** use [Conventional Commits](https://www.conventionalcommits.org) (`fix(mv-edit): …`, `feat: …`,
   `docs: …`).
+
+## Writing a skill
+
+One folder per skill, named like the skill:
+
+```
+.claude/skills/mv-example/
+├── SKILL.md        what the agent follows; keep it to the steps and the rules
+├── references/     detail the agent opens only when a step needs it (formats, model notes)
+└── scripts/        the exact parts: Python, run as `python3 -I <path>` from the repo root
+```
+
+Start `SKILL.md` from this:
+
+````markdown
+---
+name: mv-example
+description: Use only when working in the cremi-mv-workflow repo (Cremi MV workflow, projects in mv/<slug>/). <What it does.> Use when the user says "<phrase>", "<phrase>". Runs after <skill>, before <skill>.
+---
+
+# mv-example — <one line>
+
+> **Repo check first.** <copy this paragraph from another skill>
+
+## Example
+
+```text
+<what the user says>
+```
+
+<What the agent does, the files it writes, what it costs.>
+
+## In / out (project folder `mv/<slug>/`)
+
+## Steps
+
+## Review
+
+<Where the agent stops, and what the user decides.>
+````
+
+Then add its row to [AGENTS.md](AGENTS.md), run `python3 -I scripts/sync-agent-skills.py` to generate the pointer for
+Codex, and run the checks above. A workflow that not everyone needs belongs in `packages/`:
+[packages/README.md](packages/README.md).
 
 ## How releases work
 

@@ -13,6 +13,16 @@ through `mv-make`.
 Run every command from the **repo root**. `S=.claude/skills/sketch-to-video/scripts` once the package is enabled (or
 `packages/sketch-to-video/scripts` — the same files). The scripts are standard-library Python + ffmpeg, `python3 -I`.
 
+## Example
+
+```text
+Make a sketch to video reel from this song: ~/Music/my-song.mp3
+```
+
+Asks for the idea, the music section and the cap, then writes the shot list and `reel/cut-plan.md` for approval. The
+result is `edit/reel.mp4`: pencil storyboard on top, final shot below. A free run on test data is in
+[README.md](README.md).
+
 ## Inputs / outputs (`mv/<slug>/`)
 
 | File | Written by | |

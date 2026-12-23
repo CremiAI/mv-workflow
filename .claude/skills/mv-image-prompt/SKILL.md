@@ -14,6 +14,22 @@ description: Use only when working in the cremi-mv-workflow repo (Cremi MV workf
 
 **The clip follows the image, not the words.** Look, light and identity must already be in the image before the clip is rendered; adding colour/light words to the clip prompt only makes the clip 2–2.5% darker (NG1-03, STD-35, MQ1-03, AB-27). On a still image the words do work: stating low-key in numbers makes the dark areas ×1.5–2.4 (NG1-04). That is why the look is written at this step.
 
+## Example
+
+```text
+Make the first frame for scene S01.
+```
+
+On the bundled example (copy `examples/porch-light` to
+`mv/porch-light` first), 0 credits:
+
+```bash
+python3 -I .claude/skills/mv-image-prompt/scripts/build-image-prompts.py mv/porch-light/storyboard.json --scene S01
+```
+
+Writes `prompts/image/S01.txt` and reports the scene as HELD: Mara has no character sheet yet, and without one the
+model would invent her face.
+
 ## In / out (`mv/<slug>/`)
 
 | File | Role |

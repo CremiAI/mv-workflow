@@ -15,6 +15,21 @@ description: Use only when working in the cremi-mv-workflow repo (Cremi MV workf
 The last step that costs nothing. A mistake here means paying to render the wrong scenes. Once written, the board goes
 to you for review.
 
+## Example
+
+```text
+Storyboard the MV.
+```
+
+Writes `storyboard.json` and `storyboard.md`, then checks them. The same check on the bundled example (copy `examples/porch-light` to
+`mv/porch-light` first), 0 credits:
+
+```bash
+python3 -I .claude/skills/mv-storyboard/scripts/check-storyboard.py mv/porch-light/storyboard.json
+```
+
+`3 scenes · span 24.0 s / song 24.0 s`, 0 errors.
+
 ## In / out (project folder `mv/<slug>/`)
 
 | File | Written by | Used for |

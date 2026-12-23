@@ -17,6 +17,15 @@ wrong word (AB-48) — a broken clip goes back to mv-clip-qa. The early lip-sync
 audio slice of a singing scene starts exactly at the vocal entry (mv-video-prompt, NG5-01); a clip that is still off by
 a STEADY amount above the threshold gets measured and compensated by exactly the measurement (step 2b, safety net).
 
+## Example
+
+```text
+Edit the MV, warm and dark, and cut two Shorts from the chorus.
+```
+
+Builds `edit/edl.json` from the storyboard, assembles and grades the approved clips, and exports `edit/mv.mp4`, exactly
+as long as the song, plus two 9:16 files in `edit/shorts/`. 0 credits.
+
 ## In / out (project folder `mv/<slug>/`)
 
 | File | Written by | |

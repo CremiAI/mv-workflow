@@ -16,6 +16,15 @@ This skill holds no rules for the individual steps: each step calls its own skil
 are only followed when they are part of each step's work package (SP-16) ⇒ before every step, open that skill's
 SKILL.md; do not work from memory.
 
+## Example
+
+```text
+Make an MV from this song: ~/Music/my-song.mp3
+```
+
+Creates `mv/my-song/`, asks one round of questions (template, concept direction, credit cap), then runs step 1 and
+stops at the first ★. Later, "where is the MV at?" runs `project.py status mv/my-song` and continues from "Next step".
+
 ## Session start — ask ONE round of questions
 
 1. `python3 -I .claude/skills/mv-make/scripts/project.py status mv/<slug>` — if the project exists, continue from

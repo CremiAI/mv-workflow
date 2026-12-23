@@ -8,6 +8,15 @@ description: >-
 
 Turns **a song + a character** into a cinematic, slow-motion lyric video in the style of indie "Official Lyric Video" channels: many short shots of the idol in varied places and angles, gentle movement, big elegant lyrics, soft transitions. The paid work (images, clips) goes through Cremi; everything else is free, local ffmpeg in `scripts/`.
 
+## Example
+
+```text
+Make a lyric video for Luna from song.mp3, lyrics.txt and her character sheet.
+```
+
+Asks for anything missing and a credit cap, times the lyrics, offers three concepts, then shows every keyframe for
+approval before any clip is rendered. Delivers `<Artist>_<Title>_16x9.mp4` and `_9x16.mp4`.
+
 ## What's new in v2 (v2.1: fixes after the first real run, 2026-12-08)
 
 Same steps, same rules, nothing new to provide. Everything new runs on its own or is optional:
