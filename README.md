@@ -118,22 +118,24 @@ More on [Cremi's YouTube channel](https://www.youtube.com/@CremiAI).
 **A full music video**
 
 ```text
-Make an MV from this song: ~/Music/my-song.mp3. Cinematic, a lighthouse keeper who waits for a ship.
+Make an MV from this song: ~/Music/my-song.mp3.
+Cinematic, a lighthouse keeper who waits for a ship.
 Tell me what it will cost before you spend anything.
 ```
 
 **A vertical lip-sync short** (no song analysis, at most 3 questions)
 
 ```text
-Make a studio short from this song: ~/Music/my-song.mp3. Section 0:54–1:24. Character: a woman in her twenties,
-shoulder-length hair, denim jacket. Quote first, generate nothing yet.
+Make a studio short from this song: ~/Music/my-song.mp3. Section 0:54–1:24.
+Character: a woman in her twenties, shoulder-length hair, denim jacket.
+Quote first, generate nothing yet.
 ```
 
 **Free, without a song of your own**
 
 ```text
-Copy examples/porch-light to mv/porch-light, check its storyboard and build the image and video prompts.
-Quote only, generate nothing.
+Copy examples/porch-light to mv/porch-light, check its storyboard
+and build the image and video prompts. Quote only, generate nothing.
 ```
 
 **Pick up where you left off**
@@ -149,16 +151,9 @@ More, with what each one makes and costs: [docs/prompts.md](docs/prompts.md).
 There is no app and no server. Your agent reads one skill per step, runs small local scripts for the exact parts (beat
 grid, lyric timing, prompt assembly, cuts, grade), and calls the Cremi CLI for images and clips.
 
-```mermaid
-flowchart LR
-  A([Your song]) --> B[Analyse<br/>beats, words]
-  B --> C[3 concepts]
-  C -->|★ pick one| D[Character and<br/>design sheets]
-  D -->|★ approve faces| E[Storyboard]
-  E -->|★ approve scenes| F[Scene images]
-  F -->|★ approve frames| G[Clips]
-  G -->|★ keep or redo| H[Edit and grade]
-  H --> I([16:9 master<br/>+ 9:16 Shorts])
+```text
+song → analysis → 3 concepts ★ → character and design sheets ★ → storyboard ★
+     → scene images ★ → clips ★ → keep or redo ★ → edit and grade ★ → 16:9 master + 9:16 Shorts
 ```
 
 ★ is where the agent stops for you. Ask for the status at any time and it prints the real state of the project. This is
@@ -210,7 +205,7 @@ Three optional packages load only when you enable them (`python3 -I scripts/pack
 - Prices are read live from Cremi, so you see the number before each paid step. Quotes are free.
 
 ```text
-STOP: ./project.json has no credit_cap. Ask the user ONCE for a cap for the whole project … Nothing was run.
+STOP: ./project.json has no credit_cap. Ask the user ONCE for a cap … Nothing was run.
 ```
 
 What to expect (always check the live quote):
