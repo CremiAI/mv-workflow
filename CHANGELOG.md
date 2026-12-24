@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 0.16.1 — 2026-12-23
+
+Documentation for the launch; no change to how an MV is made.
+
+- **README** rewritten: what you get, music videos made with Cremi, the one-line install, prompts to copy, and typical
+  credit costs. The details moved to `docs/`: how it works, prompts, install, commands, privacy.
+- **Every skill has an `## Example`**: what you say and what you get. `lint-skills.py` now requires it. The three
+  packages have one too (dance-to-video 0.4.1, lyric-music-video 2.2.1, sketch-to-video 0.2.1).
+- **CONTRIBUTING** shows the layout of a skill and a template to start a new one.
+
 ## 0.16.0 — 2026-12-23 · first public release
 
 The first public edition of the Cremi MV workflow: agent skills that take one song to a finished AI music video in

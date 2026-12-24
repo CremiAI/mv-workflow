@@ -6,7 +6,7 @@
 Every skill needs: frontmatter `name` equal to its folder name · a `description` that STARTS with the gate sentence
 `GATE` (so an agent does not load the skill while you work in a different workflow) · the `REPO_CHECK` paragraph in
 its body (a copy installed outside a clone — `npx skills add`, a plugin, a global copy — has no money hook and no repo
-scripts, so it must stop) · a `` `<name>` `` line in AGENTS.md at the repo root (Codex reads that table). Anything missing => one line per error, exit 1. Clean => exit 0.
+scripts, so it must stop) · an `## Example` section (what the user says, what they get) · a `` `<name>` `` line in AGENTS.md at the repo root (Codex reads that table). Anything missing => one line per error, exit 1. Clean => exit 0.
 """
 import glob
 import os
@@ -21,6 +21,7 @@ for _s in (sys.stdout, sys.stderr):  # Windows: the default cp1252 pipe breaks n
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GATE = "Use only when working in the cremi-mv-workflow repo"
 REPO_CHECK = "> **Repo check first.**"
+EXAMPLE = re.compile(r"^## Example$", re.M)
 
 
 def read_frontmatter(path):
@@ -60,6 +61,8 @@ def lint(skills_dir, agents_md):
             errors.append(f"{name}: description does not start with the gate sentence '{GATE}…'")
         if REPO_CHECK not in texts[f]:
             errors.append(f"{name}: body has no '{REPO_CHECK}' paragraph (copy it from another skill)")
+        if not EXAMPLE.search(texts[f]):
+            errors.append(f"{name}: body has no '## Example' section (what the user says, what they get)")
         if agents is not None and f"`{name}`" not in agents:
             errors.append(f"{name}: not listed in AGENTS.md")
     return errors, len(files)

@@ -16,6 +16,16 @@ The concept decides what the MV tells. Writing it is $0; only the concept image 
 [concept-rules.md](references/concept-rules.md). "The client" below = whoever the MV is for (the user, or the user's
 customer); what the client asked for wins over the rules.
 
+## Example
+
+```text
+Give me three concepts for this song. I like rain and empty streets, and nobody sings on camera.
+```
+
+Copies the wishes into `brief.md`, writes three options of different kinds to `concept/options.md`, checks them with
+`check-concept.py`, and stops for the user to pick one. The pick is expanded into `concept.md`. Text costs 0 credits;
+the optional 3×3 concept image is paid.
+
 ## In / out (project folder `mv/<slug>/`)
 
 | File | Written by | Content |

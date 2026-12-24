@@ -16,6 +16,15 @@ with **`PY=.packages-venv/dance-to-video/bin/python`** (Windows: `.packages-venv
 No venv yet: `python3 -I $S/setup-env.py` (check, no network) → ask the user **once** (~1.4 GB) →
 `setup-env.py install`. Previs needs node + Chrome + `previs.py install` (~54 MB of npm, ask once).
 
+## Example
+
+```text
+Make a dance MV from this song: ~/Music/my-song.mp3. I have a character but no choreography.
+```
+
+Measures the BPM, proposes freely licensed choreography that fits it, and builds the previs. Generation is a dry run
+with a cost table until the user approves the spend.
+
 ## Step 0 — ask once: what do you have?
 
 Music (your own file — **never** taken from a dance video)? Choreography (self-filmed / picked from the library)?

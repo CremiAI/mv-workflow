@@ -26,3 +26,8 @@ to their Mixkit page.
 | `wm-georgia-tbilisoba` | Wikimedia Commons, by David Osipov | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 Per-entry source URLs: the `url` field of each entry in `library.jsonl`.
+
+## README pictures (`docs/media/`)
+
+Not third-party, but not MIT either: stills and excerpts from Cremi's own music videos, © Cremi AI, all rights reserved.
+See [docs/media/README.md](docs/media/README.md).

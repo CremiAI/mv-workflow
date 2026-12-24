@@ -16,6 +16,21 @@ description: Use only when working in the cremi-mv-workflow repo (Cremi MV workf
 guard, Avoid and the model tail have to be in the text: this skill adds them with a script. **A clip follows the image, not the text** (STD-35, MQ1-03; R1 §4c: text in a clip prompt has under 3 % effect):
 the look and the identity must already be in the images from step 6; the text here handles motion, order and state.
 
+## Example
+
+```text
+Write the clip prompts for Seedance 2.5 and quote them. Generate nothing.
+```
+
+On the bundled example (copy `examples/porch-light` to
+`mv/porch-light` first), 0 credits:
+
+```bash
+python3 -I .claude/skills/mv-video-prompt/scripts/build-video-prompts.py mv/porch-light/storyboard.json --all --model seedance-2.5 --quote
+```
+
+Writes `prompts/video/S01.seedance-2.5.txt` and so on, plus one line per clip in `prompts/video/jobs.jsonl`.
+
 ## In / out (`mv/<slug>/`)
 
 | File | Role |

@@ -36,6 +36,15 @@ winget (Chocolatey when winget is missing). Windows without a working `python3` 
 `powershell -ExecutionPolicy Bypass -File scripts/doctor.ps1` (same flags; it looks for `py -3`/`python`, or prints how
 to install one). Windows details and what is not yet tested on a real Windows machine: `docs/windows.md`.
 
+## Example
+
+```text
+Set up my machine
+```
+
+Runs `python3 scripts/doctor.py`, shows what is missing, asks once, installs it with `--install --yes`, and opens the
+browser for `cremi login`. Ends with the first thing to say: "Make an MV from this song: <file>". 0 credits.
+
 ## Steps
 
 1. `python3 scripts/doctor.py --install`. Read the 3 groups: **Required** · **Step 1 song analysis** · **Optional**.

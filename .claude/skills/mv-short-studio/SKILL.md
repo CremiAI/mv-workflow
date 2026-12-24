@@ -20,6 +20,16 @@ if anything is missing, follow the `mv-setup` skill with `--minimal`.
 
 Command: `python3 -I .claude/skills/mv-short-studio/scripts/studio.py <command> mv/<slug> …` from the repo root.
 
+## Example
+
+```text
+Make a studio short from this song: ~/Music/my-song.mp3. Section 0:54–1:24. Character: a woman in her twenties,
+shoulder-length hair, denim jacket. Quote first, generate nothing yet.
+```
+
+Creates the project, cuts the 30 s section into slices of 15 s or less, and shows `quote.md`: the price per model, 0
+credits spent. The user then sets a cap and picks a model.
+
 ## Asking — at most 3 times before the quote table
 
 If the user already said everything in the first message, do not ask again. Whatever is missing goes into **one** question:

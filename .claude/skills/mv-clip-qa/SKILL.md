@@ -16,6 +16,15 @@ description: Use only when working in the cremi-mv-workflow repo (Cremi MV workf
 black/frozen defects are under 1 % (MQ1-26); only the grid-leak detector could be calibrated (STD-17). The machine here
 only points at where to look first.
 
+## Example
+
+```text
+Which clips need a redo?
+```
+
+Scans `clips/`, makes a 12-frame sheet per clip in `qa/sheets/`, and lists them in `qa/approvals.md` for the user to
+mark `keep`, `reject` or `redo`. The redo ids go to `qa/redo.txt`, which mv-render-cremi reads. 0 credits.
+
 ## In / out (project folder `mv/<slug>/`)
 
 | File | Written by | |

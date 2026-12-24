@@ -20,6 +20,15 @@ Step 4 of the MV pipeline. One skill for three kinds of sheet, because the mecha
 | location | `references/location.md` | written by you: HERO + 3 views |
 | element, props board | `references/props.md` | element: fill in the 3-panel template; board: inserted by the script |
 
+## Example
+
+```text
+Make the location sheet for the porch and the sheet for Mara's cardigan.
+```
+
+Writes both descriptions into `assets/assets.json`, builds `prompt.txt` for each, prints the total price, draws them
+through the money gate, and shows each sheet beside the concept image for approval.
+
 ## Assumptions (defaults in force)
 - D1: images through the cremi CLI (`gpt-image-2` 2K, 16:9).
 - D2: no cap yet ⇒ ask for the cap **once** for the whole session (shared `project.json` with mv-character-sheet), keep the running total in `spend-log.jsonl`.
